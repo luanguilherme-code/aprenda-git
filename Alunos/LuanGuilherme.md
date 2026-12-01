@@ -16,5 +16,5 @@ Técnico de informática para internet
 
 ## Link do Perfil
 
-\[Luan Guilherme](https://github.com/luanguilherme-code)
+[Luan Guilherme](https://github.com/luanguilherme-code)
 
